@@ -11,6 +11,6 @@ use nano to edit the file located at /etc/neplan/00-installer-config.yaml and us
           via: <upstream>
       nameservers:
         addresses:
-          - <dns>```
-
+          - <dns>``
+```
 after that probably install nmtui because its easier, you might have to go into /etc/NetworkManager/NetworkManager.conf and set managed=true and restart Network Manager
