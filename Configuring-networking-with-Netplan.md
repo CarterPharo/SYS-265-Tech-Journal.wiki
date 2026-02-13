@@ -13,4 +13,4 @@ network:
         addresses:
           - <dns>
 
-after that probably install nmtui because its easier, you might have to go into /etc/NetworkManager/NetworkManager.conf and set managed=true
+after that probably install nmtui because its easier, you might have to go into /etc/NetworkManager/NetworkManager.conf and set managed=true and restart Network Manager
